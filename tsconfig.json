@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["DOM","DOM.Iterable","ESNext"],"strict":true,"noEmit":true,"skipLibCheck":true,"module":"ESNext","moduleResolution":"Bundler","jsx":"react-jsx","esModuleInterop":true,"allowImportingTsExtensions":true,"types":["node"]},"include":["main.tsx","app/page.tsx","lib/company.ts","lib/enquiry.ts","tests/enquiry.test.ts"]}
