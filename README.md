@@ -31,3 +31,8 @@ To connect an external enquiry endpoint to the Pages frontend, set `ENQUIRY_ENDP
 
 The API validates fields, quantity and body size; checks a honeypot and minimum fill time; and applies best-effort per-isolate IP rate limiting. Add platform rate limiting or CAPTCHA before high-volume public use. Provider acceptance is reported as submission to the email service, never guaranteed inbox delivery.
 
+
+## Equipment catalogue
+
+The supplied equipment list contains 292 entries, presented as 263 distinct products across 14 categories. Shared products belong to every relevant category and equipment type. Catalogue data is maintained in lib/catalogue.ts and connected through lib/company.ts. Visitors can search, filter, browse 12 items per page, view product details and request a product-specific quote. Product imagery, specifications, prices and stock status are omitted until supplied.
+
