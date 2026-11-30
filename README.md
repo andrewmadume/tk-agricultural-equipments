@@ -4,7 +4,7 @@ React and TypeScript website for TK Agricultural Equipment Supplier, Harare, Zim
 
 ## GitHub Pages
 
-The published site is built into `docs/`. In repository Settings → Pages, select **Deploy from a branch**, **main**, and **/docs**. GitHub Pages hosts static content; it cannot run the email API.
+The published site is built into `docs/`. In repository Settings → Pages, the source is **GitHub Actions**. The included `.github/workflows/pages.yml` deploys `docs/` automatically when it changes on `main`. GitHub Pages hosts static content; it cannot run the email API.
 
 To update the website:
 
@@ -30,3 +30,4 @@ The full build produces `dist/server/index.js`, a self-contained Cloudflare Work
 To connect an external enquiry endpoint to the Pages frontend, set `ENQUIRY_ENDPOINT` and configure the backend to allow the exact Pages origin through CORS and server-side origin validation. The included same-origin Worker API is ready for deployment of the complete app on a Worker host.
 
 The API validates fields, quantity and body size; checks a honeypot and minimum fill time; and applies best-effort per-isolate IP rate limiting. Add platform rate limiting or CAPTCHA before high-volume public use. Provider acceptance is reported as submission to the email service, never guaranteed inbox delivery.
+
